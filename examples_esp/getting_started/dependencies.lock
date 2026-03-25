@@ -1,0 +1,18 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.5.2
+  nRF24/RF24:
+    dependencies:
+    - name: idf
+      version: '>=5.1.0'
+    source:
+      path: /home/udara/Documents/Test/bluetooth-jammer/components/RF24
+      type: local
+    version: '*'
+direct_dependencies:
+- nRF24/RF24
+manifest_hash: 62332cf2b33509836cfd8d2ad256c94517f5e0e3baf613ff2fe057c049ee56a8
+target: esp32
+version: 2.0.0

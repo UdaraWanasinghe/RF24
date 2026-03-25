@@ -1,0 +1,6 @@
+dependencies:
+  nRF24/RF24:
+    # For external projects (outside the RF24 repository),
+    # clone the RF24 esp-idf branch into the `components` directory.
+    # For this project, we reference the local repository (for testing purposes).
+    path: ../../../
